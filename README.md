@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-
+Deeping dive in ai and ml.
 
 <!--
 **cookieshop02/cookieshop02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
